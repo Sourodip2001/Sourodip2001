@@ -17,7 +17,6 @@
 
 I'm a DevOps & Cloud Infrastructure engineer working across **AI Infrastructure**, **CI/CD automation** and **cloud-native platforms**. I enjoy breaking down complex distributed systems into clean, reliable architectures and sharing what I learn with the community.
 
-```yaml
 apiVersion: human/v1
 kind: Engineer
 metadata:
@@ -36,7 +35,7 @@ spec:
   offDuty: [weekend football, home workouts]
 status:
   phase: Running
-```
+
 
 ---
 
