@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a DevOps & Cloud Infrastructure engineer working across **backend development**, **CI/CD automation** and **cloud-native platforms**. I enjoy breaking down complex distributed systems into clean, reliable architectures and sharing what I learn with the community.
+I'm a DevOps & Cloud Infrastructure engineer working across **AI Infrastructure**, **CI/CD automation** and **cloud-native platforms**. I enjoy breaking down complex distributed systems into clean, reliable architectures and sharing what I learn with the community.
 
 ```yaml
 apiVersion: human/v1
